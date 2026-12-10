@@ -31,7 +31,7 @@ No background timers, the window is created only when you open it, and it does n
 
 ## More from GG Forge
 
-More free addons for WoW Forever and other projects at **[gg-forge.com](https://gg-forge.com/en/?ref=addontemplate)**.
+More free addons for WoW Forever: **[all GG Forge addons on CurseForge](https://www.curseforge.com/members/gg_forge/projects)**.
 
 Source code: https://github.com/GG-Forge-Dev/addon-template
 
